@@ -1,6 +1,3 @@
-Since I hadn't finished cleaning all the data yet I still needed to figure out a way to do this.
-While scrolling through my merged data, I noticed around 15 entries that weren't correctly merged.
-
 While going through the merged data, I've found multiple entries in the location column that didn't exactly show what I wanted it to show. Therefore I made a list of these incorrect entries, and created a function to fix or filter these entries.
 These are all the incorrect entries:
 - Almere Buiten → Almere
