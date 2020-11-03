@@ -12,6 +12,8 @@ Therefore I've decided to slightly change my research question and drew a new sk
 - How many parking spots are there in Amsterdam?
 - How many charging points are available in Amsterdam?
 
+## Updated Sketch
+
 To visualize this I've created a lollypop chart. In this lollypop chart I'm showing how many parking spots with charging poles there are, and how many normal parking spots there are.
 I also want to add the ability to switch between cities and towns, to clearly see a difference in parking spots.
 
