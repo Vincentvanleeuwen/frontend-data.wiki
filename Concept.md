@@ -1,0 +1,17 @@
+## Research Question
+
+**How does changing to an electric car impact your parking availability in Amsterdam?**
+- How many parking spots are there in Amsterdam?
+- How many charging points are available in Amsterdam?
+- How many of the handicapped parking spots include a charging point?
+
+I tried to search for data that shows the amount of handicapped parking spots. Sadly no data set on RDW or Data.Amsterdam contained the data that I needed.
+Therefore I've decided to slightly change my research question and drew a new sketch so I can still make a nice visualization.
+ 
+**How much parking availability does Amsterdam have compared to other cities and towns?**
+- How many parking spots are there in Amsterdam?
+- How many charging points are available in Amsterdam?
+
+To visualize this I've created a lollypop chart. In this lollypop chart I'm showing how many parking spots with charging poles there are, and how many normal parking spots there are.
+
+![Sketch Five](https://github.com/Vincentvanleeuwen/frontend-data/blob/main/media/sketches/sketch5.jpg?raw=true)
