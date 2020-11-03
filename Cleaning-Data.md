@@ -11,6 +11,7 @@ These are all the incorrect entries:
 - Garage Boschplein → Sneek
 - haarlem → Haarlem
 - Parkeergarage Station → DELETE
+- Carpool Nuenen A270 → DELETE
 
 I started by looking around for a fix to make cities start with a capital letter. I found a great example on stack overflow that I could use.
 
