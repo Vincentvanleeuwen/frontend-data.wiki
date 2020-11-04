@@ -18,3 +18,4 @@ To visualize this I've created a lollypop chart. In this lollypop chart I'm show
 I also want to add the ability to switch between cities and towns, to clearly see a difference in parking spots.
 
 ![Sketch Five](https://github.com/Vincentvanleeuwen/frontend-data/blob/main/media/sketches/sketch5.jpg?raw=true)
+![Sketch Five](https://github.com/Vincentvanleeuwen/frontend-data/blob/main/media/sketches/sketch5.jpg?raw=true)
