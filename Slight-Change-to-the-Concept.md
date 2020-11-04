@@ -22,4 +22,6 @@ I also want to add the ability to switch between cities and towns, to clearly se
 
 I then got the idea to be able to turn of parking spots or charging poles because there is just too big of a difference between the amount of parking spots and the amount of charging poles. If you were to hover over a city it will show a tooltip with the exact amount of parking spots and charging points.
 ![Sketch Seven](https://github.com/Vincentvanleeuwen/frontend-data/blob/main/media/sketches/sketch6.jpg?raw=true)
+
+I also thought It'd be interesting to show the amount of charging poles per parking spot per city/town.
 ![Sketch Eight](https://github.com/Vincentvanleeuwen/frontend-data/blob/main/media/sketches/sketch7.jpg?raw=true)
