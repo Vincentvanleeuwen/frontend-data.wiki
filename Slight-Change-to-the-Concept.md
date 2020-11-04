@@ -14,10 +14,12 @@ Therefore I've decided to slightly change my research question and drew a new sk
 
 ## Updated Sketch
 
-To visualize this I've created a lollypop chart. In this lollypop chart I'm showing how many parking spots with charging poles there are, and how many normal parking spots there are.
+To visualize this I've created a lollypop chart. In this lollypop chart I'm showing how many charging points there are, and how many normal parking spots there are.
 I also want to add the ability to switch between cities and towns, to clearly see a difference in parking spots.
 
 ![Sketch Five](https://github.com/Vincentvanleeuwen/frontend-data/blob/main/media/sketches/sketch5.jpg?raw=true)
 ![Sketch Six](https://github.com/Vincentvanleeuwen/frontend-data/blob/main/media/sketches/sketch4.jpg?raw=true)
+
+I then got the idea to be able to turn of parking spots or charging poles because there is just too big of a difference between the amount of parking spots and the amount of charging poles. If you were to hover over a city it will show a tooltip with the exact amount of parking spots and charging points.
 ![Sketch Seven](https://github.com/Vincentvanleeuwen/frontend-data/blob/main/media/sketches/sketch6.jpg?raw=true)
 ![Sketch Eight](https://github.com/Vincentvanleeuwen/frontend-data/blob/main/media/sketches/sketch7.jpg?raw=true)
