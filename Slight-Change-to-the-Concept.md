@@ -9,8 +9,8 @@ I tried to search for data that shows the amount of handicapped parking spots. S
 Therefore I've decided to slightly change my research question and drew a new sketch so I can still make a nice visualization.
  
 **How many charging points do parking garages have in comparison to parking spots in different towns and cities in The Netherlands?**
-- How many parking spots are there in Amsterdam?
-- How many charging points are available in Amsterdam?
+- How many parking garage spots are there per city or town?
+- How many charging points are available in parking garages in a city or town?
 
 ## Updated Sketch
 
