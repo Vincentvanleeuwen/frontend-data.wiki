@@ -48,3 +48,4 @@ Because of this you are supposed to make a variable of all the circles.
 ```
 
 By creating a separate variable of the circles, you can apply event listeners and transitions in different calls, because you're not changing the type of element of the circles.
+You also need to specify what data is changing after you've put down the .transition(). If you specify the changed data before calling the transition, it'll not know where to transition to.
