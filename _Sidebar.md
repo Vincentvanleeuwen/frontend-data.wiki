@@ -5,4 +5,4 @@
 
  
 **What I've Learned**
-* **[D3 Transitions & Update ](https://github.com/Vincentvanleeuwen/frontend-data/wiki/D3-Transitions)**
+* **[D3 Transitions & Update ](https://github.com/Vincentvanleeuwen/frontend-data/wiki/D3-Transitions-&-Update)**
