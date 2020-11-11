@@ -98,4 +98,59 @@ export const restructureDataSets = (arr) => {
 };
 ```
 
-This didn't seem to work as I want because every time an entry goes through the reduce function, I'm setting acc back to an empty object with city and towns in it.
+This didn't seem to work as I want because every time an entry goes through the reduce function, I'm setting accumulator back to an empty object with city and towns in it.
+
+After a lot of trial and error, Jonah advised me to make use of .find() just like I did in my Merge function.
+The way I'm getting the location, capacity and chargingPoints is correct. I'm getting the correct values from those variables.
+
+I wanted the reduce function to merge city with a double entry. So I created a findIndex function that looked for items with the same location, and returned the index of this item to the variable "itemIndex". To check if this item exists, I checked if itemIndex is higher than -1. If it's -1 it means it doesn't exist. If it exists, I'm only pushing the amount of capacity and chargingPoints to the existing item. Otherwise I'm creating a new object and adding it directly to the accumulator.
+
+```jsx
+export const restructureDataSets = (arr) => {
+  console.log(arr);
+
+  return arr.reduce((acc, cur) => {
+
+    let location = cur[3][1];
+    let capacity = +cur[0][1];
+    let chargingPoints = +cur[1][1];
+
+    // Check if location matches another entries' location, return the index
+    const itemIndex = acc.findIndex(item => item.location === location);
+
+    // Check if index exists
+    if(itemIndex > -1) {
+
+      // Add capacity/chargingpointcapacity to this object
+      acc[itemIndex].capacity += capacity;
+      acc[itemIndex].chargingPointCapacity += chargingPoints;
+    } else {
+
+      // Otherwise create a new entry
+      const newItem = {
+        location: null,
+        capacity: 0,
+        chargingPointCapacity: 0,
+        type: null
+      };
+
+      // Add capacity, chargingPointCapacity, and location to entry
+      newItem.location = location;
+      newItem.capacity += capacity;
+      newItem.chargingPointCapacity += chargingPoints;
+
+      // Set the type of the entry
+      if (!newItem.type) {
+        // Check if town or city
+        if (cities.includes(location)) {
+          newItem.type = 'city';
+        } else {
+          newItem.type = 'town';
+        }
+      }
+      acc.push(newItem);
+    }
+    return acc;
+  }, []);
+};
+```
