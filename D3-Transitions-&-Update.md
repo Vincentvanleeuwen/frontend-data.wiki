@@ -21,7 +21,7 @@ I knew of the function .transition() so I tried adding that to the lollipops the
             });
 ```
 
-Bij placing it right after the join('circle') you'd imagine it puts a transition on all the circles that are being created.
+By placing it right after the join('circle') you'd imagine it puts a transition on all the circles that are being created.
 However this is a unique case. Because we are calling .transition on the join('circle') it automatically makes a transition object from all those circles.
 Because of this you are supposed to make a variable of all the circles.
 
