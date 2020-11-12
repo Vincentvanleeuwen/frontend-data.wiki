@@ -25,7 +25,7 @@ You can also add transitions to join like this:
                   .call(enter => enter.transition(t))
     update => update.attr('fill', 'red')
                     .call(update => update.transition(t))
-    exit => exit.attr('brown')
+    exit => exit.attr('fill', 'brown')
                 .call(exit => exit.transition(t))
                   .remove();
  )
