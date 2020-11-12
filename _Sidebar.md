@@ -1,4 +1,6 @@
 Wiki part one: **[Functional Programming](https://github.com/Vincentvanleeuwen/functional-programming/wiki)**
+
+
 **Process**
  
 * **[Slight Change to the Concept](https://github.com/Vincentvanleeuwen/frontend-data/wiki/Slight-Change-to-the-Concept)**
