@@ -22,6 +22,7 @@ usageid: "GARAGEP"
 ```
 
 Because I don't need all properties, I filtered the array with the needed columns and merged the two data sets into the following data set.
+see: https://github.com/Vincentvanleeuwen/frontend-data/blob/main/modules/cleanData.js#L35-L200
 
 ```jsx
 [0-83]  0: {
