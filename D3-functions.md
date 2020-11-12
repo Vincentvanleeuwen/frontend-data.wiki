@@ -1,10 +1,10 @@
 **select()**
 
-Select is used to select an svg element within your page. For instance you can use select('.lolly') to select the element with the class 'lolly'. You can also try select('#lolly') to select id's.
+Select is used to select an svg element within your page. For instance you can use ```select('.lolly')``` to select the element with the class 'lolly'. You can also try ```select('#lolly')``` to select id's.
 
 **selectAll()**
 
-If you'd have a list of elements you want to select, you can just use selectAll(.lollies).
+If you'd have a list of elements you want to select, you can just use ```selectAll('.lollies')```.
 
 **data()**
 
