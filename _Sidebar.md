@@ -9,3 +9,4 @@ Wiki part one: **[Functional Programming](https://github.com/Vincentvanleeuwen/f
  
 **What I've Learned**
 * **[D3 Transitions & Update ](https://github.com/Vincentvanleeuwen/frontend-data/wiki/D3-Transitions-&-Update)**
+* **[D3 Functions](https://github.com/Vincentvanleeuwen/frontend-data/wiki/D3-functions)**
