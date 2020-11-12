@@ -9,3 +9,4 @@ This repository builds further upon the [functional-programming repository](http
  
 **What I've Learned**
 * **[D3 Transitions & Update ](https://github.com/Vincentvanleeuwen/frontend-data/wiki/D3-Transitions-&-Update)**
+* **[D3 Functions](https://github.com/Vincentvanleeuwen/frontend-data/wiki/D3-functions)**
