@@ -31,3 +31,5 @@ location: "Almere"
 type: "town"
 }
 ```
+
+I can now successfully load this data set into d3.
