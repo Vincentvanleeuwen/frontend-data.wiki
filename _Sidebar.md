@@ -3,10 +3,13 @@ Wiki part one: **[Functional Programming](https://github.com/Vincentvanleeuwen/f
 
 **Process**
  
-* **[Slight Change to the Concept](https://github.com/Vincentvanleeuwen/frontend-data/wiki/Slight-Change-to-the-Concept)**
-* **[Cleaning Data](https://github.com/Vincentvanleeuwen/frontend-data/wiki/Cleaning-Data)**
-* **[Data Transformation](https://github.com/Vincentvanleeuwen/frontend-data/wiki/Data-transformation)**
+* **[Calculator App](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/Calculator-app)**
+* **[To Do App](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/To-Do-app)**
  
-**What I've Learned**
-* **[D3 Transitions & Update ](https://github.com/Vincentvanleeuwen/frontend-data/wiki/D3-Transitions-&-Update)**
-* **[D3 Functions](https://github.com/Vincentvanleeuwen/frontend-data/wiki/D3-functions)**
+** Vue.js @3.0.0**
+* **[$emit](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/Vue-$emit)**
+* **[Binding](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/Vue-Binding)**
+* **[Lifecycles](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/Vue-Lifecycles)**
+* **[States & Props](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/Vue-States-&-Props)**
+* **[Suspense](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/Vue-Suspense)**
+
