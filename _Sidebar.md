@@ -7,6 +7,7 @@ Wiki part one: **[Functional Programming](https://github.com/Vincentvanleeuwen/f
 * **[To Do App](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/To-Do-app)**
  
 ** Vue.js 3.0.0**
+
 * **[$emit](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/Vue-$emit)**
 * **[Binding](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/Vue-Binding)**
 * **[Lifecycles](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/Vue-Lifecycles)**
