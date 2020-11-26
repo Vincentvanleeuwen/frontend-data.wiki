@@ -1,5 +1,6 @@
 Wiki part one: **[Functional Programming](https://github.com/Vincentvanleeuwen/functional-programming/wiki)**
 
+Wiki part two: **[Frontend Data](https://github.com/Vincentvanleeuwen/frontend-data/wiki)**
 
 **Process**
  
